@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI News Indonesia - Kemajuan Terbaru Teknologi AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Particle Background -->
+    <canvas id="particles"></canvas>
+
+    <!-- Header Futuristic -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <div class="ai-logo">
+                    <i class="fas fa-brain"></i>
+                    <span>AI</span>
+                </div>
+                <h1>AI NEWS <span class="glow">INDONESIA</span></h1>
+            </div>
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="🔍 Cari AI News...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <button class="voice-search" title="Voice Search">
+                    <i class="fas fa-microphone"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="#home" class="active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#breakthrough"><i class="fas fa-rocket"></i> Breakthrough</a></li>
+                <li><a href="#business"><i class="fas fa-chart-line"></i> Business</a></li>
+                <li><a href="#research"><i class="fas fa-flask"></i> Research</a></li>
+                <li><a href="#ethics"><i class="fas fa-balance-scale"></i> Ethics</a></li>
+                <li><a href="#future"><i class="fas fa-crystal-ball"></i> Future</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <article class="hero-article">
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="GPT-5">
+                        <div class="breaking-badge">🚀 BREAKING</div>
+                        <div class="tech-badge">GPT-5</div>
+                    </div>
+                    <div class="hero-text">
+                        <span class="category ai-hot">BREAKTHROUGH</span>
+                        <h2>OpenAI Rilis GPT-5: AI Sudah Bisa <strong>Membaca Pikiran</strong> Manusia!</h2>
+                        <p>Revolusi AI terbesar sepanjang sejarah! GPT-5 capai akurasi 94% dalam membaca niat pengguna hanya dari pola typing dan emoji. Indonesia jadi negara ke-3 teruji!</p>
+                        <div class="meta">
+                            <span><i class="fas fa-user"></i> Dr. Andi Susanto, PhD AI</span>
+                            <span><i class="fas fa-clock"></i> 23 menit lalu</span>
+                            <span><i class="fas fa-eye"></i> 2.4M views</span>
+                        </div>
+                        <div class="hero-stats">
+                            <span><i class="fas fa-fire"></i> Trending #1</span>
+                            <span><i class="fas fa-star"></i> 9.8/10</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Featured AI News -->
+        <section class="featured" id="breakthrough">
+            <div class="container">
+                <div class="section-header">
+                    <h2><i class="fas fa-bolt"></i> AI BREAKTHROUGHS TODAY</h2>
+                    <a href="#" class="see-more">View All →</a>
+                </div>
+                <div class="news-grid">
+                    <article class="news-card ai-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1708210494163-afa7b27d1d5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Quantum AI">
+                            <span class="live-badge">LIVE</span>
+                        </div>
+                        <div class="card-content">
+                            <span class="category quantum">QUANTUM AI</span>
+                            <h3>Google Quantum AI Pecahkan Masalah 1 Juta Tahun dalam 3 Menit!</h3>
+                            <p>Sycamore Quantum chip + AI hybrid selesaikan optimasi logistik global. Hemat biaya US$10 Triliun/tahun!</p>
+                            <div class="card-meta">
+                                <span>QuantumDaily</span>
+                                <span><i class="fas fa-heart"></i> 156K</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="news-card ai-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="NVIDIA">
+                        </div>
+                        <div class="card-content">
+                            <span class="category business">BUSINESS</span>
+                            <h3>NVIDIA Capai Valuasi $4 Triliun - Raja AI Chip!</h3>
+                            <p>H100 Blackwell chip terjual habis sampai 2026. Indonesia pesan 10.000 unit untuk supercomputer nasional.</p>
+                            <div class="card-meta">
+                                <span>2 jam lalu</span>
+                                <span><i class="fas fa-chart-line"></i> +420%</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="news-card ai-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Robot">
+                        </div>
+                        <div class="card-content">
+                            <span class="category robotics">ROBOTICS</span>
+                            <h3>Tesla Optimus V3: Robot AI Bisa Masak Nasi Goreng!</h3>
+                            <p>Elon Musk demo Optimus masak 100 porsi nasi goreng dalam 1 jam. Produksi massal mulai 2025.</p>
+                            <div class="card-meta">
+                                <span>TeslaAI</span>
+                                <span><i class="fas fa-robot"></i> Live Demo</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Services -->
+        <section class="services" id="business">
+            <div class="container">
+                <div class="section-header">
+                    <h2><i class="fas fa-cogs"></i> AI TOOLS & SERVICES</h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card ai-service">
+                        <div class="service-icon">
+                            <i class="fas fa-magic"></i>
+                        </div>
+                        <h3>GPT-5 Pro</h3>
+                        <p>AI paling cerdas dunia. Generate kode, tulis laporan, analisis data dalam detik.</p>
+                        <div class="price">$29<span>/bulan</span></div>
+                    </div>
+                    <div class="service-card ai-service">
+                        <div class="service-icon">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <h3>Midjourney V7</h3>
+                        <p>Generate gambar 8K hyper-realistic. 100+ style AI art dalam 5 detik.</p>
+                        <div class="price">$19<span>/bulan</span></div>
+                    </div>
+                    <div class="service-card ai-service">
+                        <div class="service-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3>Sora Video AI</h3>
+                        <p>Buat video 4K dari text. Hollywood quality dalam 30 detik.</p>
+                        <div class="price">$49<span>/bulan</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Ticker -->
+        <section class="ai-ticker">
+            <div class="container">
+                <div class="ticker-content">
+                    <i class="fas fa-bolt"></i>
+                    <marquee behavior="scroll" direction="left" scrollamount="8">
+                        🚀 GPT-5 Live • NVIDIA $4T • Quantum Supremacy • Optimus Cooking • Indonesia AI Supercomputer • xAI Grok-3 • Stable Diffusion 4
+                    </marquee>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-brain"></i> AI News ID</h3>
+                    <p>Sumber berita AI #1 Indonesia. Update 24/7 dari Silicon Valley hingga Nusantara.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>🔥 Top Categories</h4>
+                    <ul>
+                        <li><a href="#">Generative AI</a></li>
+                        <li><a href="#">Quantum Computing</a></li>
+                        <li><a href="#">Robotics</a></li>
+                        <li><a href="#">AI Ethics</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
